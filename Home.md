@@ -5,4 +5,4 @@ PyAlert offers three modules
 - Reporting – Run and Download the reports in multiple formats based on user defined rules
 - Health Check – Check the Pipeline statistics, JVM, OS and Event Statistics
 ### Class diagrams for PyAlert Modules
-![PyAlert_Modules](https://github.com/srinivas946/PyAlert/blob/master/Overall_Modules.jpg)
+![PyAlert_Modules](https://github.com/srinivas946/PyAlert/blob/master/Images/Overall_Modules.jpg)
