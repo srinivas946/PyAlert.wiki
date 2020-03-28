@@ -7,7 +7,7 @@ Input for Reporting Module is Elasticsearch which is similar to Alerting Module.
 * QueryMaker Class converts user defined rule written in Yaml file into elasticsearch query. This query is given to Report_Engine class later this query is used to fetch the elasticsearch results which is done by Parser class
 * Report_Engine creates an object for Output_Formatting Class. Based on user defined output format and timeframe, the report will be generated in”Generated_Reports” Folder.
 
-![Reporting_Module](https://github.com/srinivas946/PyAlert/blob/master/Report_Engine.jpg)
+![Reporting_Module](https://github.com/srinivas946/PyAlert/blob/master/Images/Report_Engine.jpg)
 
 ### Procedure to Follow while using Reporting Module:
 * Write Rules in Yaml files which are located in Report_Rules Folder, In Report_Rules folder create a folder with the name simiar to elastisearch index name and store the rules in it.
