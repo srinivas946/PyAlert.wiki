@@ -8,7 +8,7 @@ PyAlert tool doesn’t contains Co-relation system, but instead it will alert th
 * Alert_Engine Loops all the indices available in elasticsearch and offers multi-threading for each and every index. Rule_Trigger class object is created to apply the rules for the events flow.
 * If any set of event matches with the rule and aggregation provided by the user an alert will trigger with an alerted as epoch timestamp.
 
-![Alerting_Module](https://github.com/srinivas946/PyAlert/blob/master/Alert_Engine.jpg)
+![Alerting_Module](https://github.com/srinivas946/PyAlert/blob/master/Images/Alert_Engine.jpg)
 
 **Note**: Make Sure ElasticSearch Index and Rules Folder names must be similar
 ### Procedure to Follow while using Alerting Module:
